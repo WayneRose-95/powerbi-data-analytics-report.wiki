@@ -2,7 +2,9 @@ For External Users of the business, SQL was used.
 
 Below are a list of business questions and answers along with screenshots of the outputs. 
 
-A full list of business queries can be found in the `powerbi-data-analytics-queries.sql` file. 
+A full list of business queries can be found in the [`powerbi-data-analytics-queries.sql`](https://github.com/WayneRose-95/powerbi-data-analytics-report/blob/main/powerbi-data-analytics-queries.sql) file. 
+
+The raw outputs of these queries can be found in the [`query_csvs`](https://github.com/WayneRose-95/powerbi-data-analytics-report/tree/main/query_csvs) folder. 
 
 ## 1. Print a list of tables 
 
